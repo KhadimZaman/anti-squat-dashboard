@@ -1,5 +1,5 @@
 {
-    "last_update_utc": "2026-12-13T23:23:07.159602",
+    "last_update_utc": "2026-12-15T04:19:33.817805",
     "update_status": "success",
     "companies": {
         "https://247vastgoedbeheer.nl/": {
@@ -7,6 +7,12 @@
             "website": "https://247vastgoedbeheer.nl/",
             "status": "accredited",
             "first_seen_utc": "2025-07-15T00:46:46.106088"
+        },
+        "https://www.annaspaces.nl/": {
+            "name": "AnnA Spaces",
+            "website": "https://www.annaspaces.nl/",
+            "status": "accredited",
+            "first_seen_utc": "2026-12-15T04:19:33.817805"
         },
         "https://www.5huizenleegstandbeheer.nl/": {
             "name": "5Huizen Vastgoed & Leegstand Beheer",
